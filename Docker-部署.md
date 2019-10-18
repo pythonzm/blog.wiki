@@ -2,7 +2,7 @@
 2. 按需求修改配置文件
    - 修改config.yml
      ```bash
-       cd /blog
+       cd blog
        vim backend/conf/config.yml
        runMode: "debug"  ---->  runMode: "release"   可选
        serverAddr: "127.0.0.1:8000"  ---->  serverAddr: "0.0.0.0:8000"
