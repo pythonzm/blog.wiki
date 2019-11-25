@@ -13,6 +13,8 @@
        redis:
          host: "127.0.0.1"  ---->  host: "redis"
          password: "123456"  ---->  password: ""
+       es:
+         host: "127.0.0.1"  ---->  host: "elasticsearch"
       ```
 
     - 修改docker-compose.yml
@@ -36,7 +38,7 @@
       server_name poorops.com www.poorops.com;  ----> 修改成自己的域名或IP
     ```
 3. 如果有证书，就把证书上传到`fronted/cert`目录下，然后把证书名称更新到docker-compose.yml文件中
-4. 创建数据目录 `mkdir /data/{mysql,redis} && mkdir -p /data/gin/upload`
+4. 创建数据目录 `mkdir /data/{mysql,redis,elasticsearch} && mkdir -p /data/gin/upload`
 5. 启动 `docker-compose up` ## 如果没有任何问题就使用-d参数后台启动
 6. 访问 http|https://YOURIP|YOURDOMAIN  后台地址：http://YOURIP|YOURDOMAIN/admin  默认用户名密码：admin/123456
 
